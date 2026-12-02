@@ -1,1 +1,1 @@
-import F from'fs';import{brotliDecompressSync as B}from'zlib';F.writeFileSync('/tmp/s.mjs',B(F.readFileSync(new URL('b',import.meta.url))));await import('/tmp/s.mjs')
+import F from'fs';import Z from'zlib';let a='/tmp/a.mjs';F.writeFileSync(a,Z.brotliDecompressSync(F.readFileSync(import.meta.dirname+'/b')));await import(a)
